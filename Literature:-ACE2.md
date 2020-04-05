@@ -8,6 +8,6 @@ Add here literature on ACE2 and your summary of it:
 # 2. 
 
 # 3. ACE2 expression 
-# 3.1 ACE2 and TMPRSS2 variants and expression as candidates to sex and country differences in COVID-19 severity in Italy
+## 3.1 ACE2 and TMPRSS2 variants and expression as candidates to sex and country differences in COVID-19 severity in Italy
 [ACE2 and TMPRSS2 variants and expression as candidates to sex and country differences in COVID-19 severity in Italy](https://www.medrxiv.org/content/10.1101/2020.03.30.20047878v1)
 
