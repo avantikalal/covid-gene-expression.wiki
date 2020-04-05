@@ -6,5 +6,6 @@ Add here literature on ACE2 and your summary of it:
 
 # 2. 
 
-# 3. ACE2 expression pattern in humans
+# 3. ACE2 expression 
+[ACE2 and TMPRSS2 variants and expression as candidates to sex and country differences in COVID-19 severity in Italy](https://www.medrxiv.org/content/10.1101/2020.03.30.20047878v1)
 
