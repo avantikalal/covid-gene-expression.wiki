@@ -29,3 +29,7 @@ Some minor comments: reports are either infected vs control (of each virus) or t
 |  svRNA184-RSV-3-indexH9_S18  |  Inf-RSV-2  |
 |  svRNA184-mock-1-indexF1_S13  |  Mock-RSV-1  |
 |  svRNA184-mock-3-indexF3_S15  |  Mock-RSV-2  |
+
+## RNA-binding proteins and PWMs
+Contains data on RNA-binding proteins and PWMs from ATtRACT, as well as the SARS-CoV-2 reference genome.
+https://drive.google.com/drive/folders/1m6E85wyqLoIZpTuhYM9lq0NWtKy7-0e7?usp=sharing
