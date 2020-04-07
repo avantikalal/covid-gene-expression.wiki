@@ -3,9 +3,13 @@
 This wiki repository collects contributions related to the "Gene Expression" group in the COVID-19 Biohackathon April 5-11 2020. This page refers to one of the 5 projects from the Gene Expression group from the virtual BioHackathon of Covid-19 and aims at analysing RNAseq data from virus infected cells in order to detect key players in the dialogue of human and SARS-CoV-2.
 
 A general page where you may find how the projects are related may be found [here](https://github.com/avantikalal/covid-gene-expression). The links to the other projects are given below:
+
 2. [Human-viral infection analyses](https://github.com/avantikalal/covid-gene-expression/tree/master/project/human-RBP-analysis)
+
 3. [Risk Factors analyses]()
+
 4. [Subtyping of expression response to drugs after COVID-19 infection]()
+
 5. [Reporting findings to electronical medical records]()
 
 ## Datasets
