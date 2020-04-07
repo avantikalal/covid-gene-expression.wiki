@@ -15,19 +15,19 @@ This project will follow a complete nextflow pipeline available [here](https://g
 We have currently chosen three studies that compare the transcriptional response of several cell types to different viruses (with different time points and concentrations as stated below): 
 |  Study  |  Virus  |  Strain  |  Cell line  |  MOI  |  Time (hpi)  |
 |  -----  |  -------  |  -----  |  -----  |  -----  |  -----    |
-|  GSE147507  |  SARS-CoV-2  |  USA-WA1/2020  |  NHBE  |  2  |  24 h  |
-|  GSE147507  |  SARS-CoV-2  |  USA-WA1/2020  |  A549  |  0.02  |  24 h  |
-|  GSE147507  |  RSV  |  A2  |  A549  |  15  |  24 h  |
-|  GSE147507  |  IAV  |  Puerto Rico/8/1934 (H1N1)  |  A549  |  5  |  9 h  |
-|  GSE122876  |  MERS-CoV  |  HCoV-EMC/2012  |  Callu-3  |  2  |  24 h  |
-|  GSE56192  |  MERS-CoV  |  HCoV-EMC/2012  |  MRC5  |  0.1  |  24 h  |
-|  GSE56193  |  MERS-CoV  |  HCoV-EMC/2012  |  MRC5  |  3  |  24 h  |
-|  GSE56194  |  MERS-CoV  |  HCoV-EMC/2012  |  MRC5  |  0.1  |  48 h  |
-|  GSE56195  |  MERS-CoV  |  HCoV-EMC/2012  |  MRC5  |  3  |  48 h  |
-|  GSE56196  |  SARS  |  Urbani strain  |  MRC5  |  0.1  |  24 h  |
-|  GSE56197  |  SARS  |  Urbani strain  |  MRC5  |  3  |  24 h  |
-|  GSE56198  |  SARS  |  Urbani strain  |  MRC5  |  0.1  |  48 h  |
-|  GSE56199  |  SARS  |  Urbani strain  |  MRC5  |  3  |  48 h
+|  [GSE147507](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE147507)  |  SARS-CoV-2  |  USA-WA1/2020  |  NHBE  |  2  |  24 h  |
+|  [GSE147507](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE147507)  |  SARS-CoV-2  |  USA-WA1/2020  |  A549  |  0.02  |  24 h  |
+|  [GSE147507](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE147507)  |  RSV  |  A2  |  A549  |  15  |  24 h  |
+|  [GSE147507](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE147507)  |  IAV  |  Puerto Rico/8/1934 (H1N1)  |  A549  |  5  |  9 h  |
+|  [GSE122876](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE122876)  |  MERS-CoV  |  HCoV-EMC/2012  |  Callu-3  |  2  |  24 h  |
+|  [GSE56192](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE56192)  |  MERS-CoV  |  HCoV-EMC/2012  |  MRC5  |  0.1  |  24 h  |
+|  [GSE56192](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE56192)  |  MERS-CoV  |  HCoV-EMC/2012  |  MRC5  |  3  |  24 h  |
+|  [GSE56192](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE56192)  |  MERS-CoV  |  HCoV-EMC/2012  |  MRC5  |  0.1  |  48 h  |
+|  [GSE56192](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE56192)  |  MERS-CoV  |  HCoV-EMC/2012  |  MRC5  |  3  |  48 h  |
+|  [GSE56192](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE56192)  |  SARS  |  Urbani strain  |  MRC5  |  0.1  |  24 h  |
+|  [GSE56192](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE56192)  |  SARS  |  Urbani strain  |  MRC5  |  3  |  24 h  |
+|  [GSE56192](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE56192)  |  SARS  |  Urbani strain  |  MRC5  |  0.1  |  48 h  |
+|  [GSE56192](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE56192)  |  SARS  |  Urbani strain  |  MRC5  |  3  |  48 h |
 
 
 # Shared data
