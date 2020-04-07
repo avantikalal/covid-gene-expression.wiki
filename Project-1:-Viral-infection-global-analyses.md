@@ -28,7 +28,7 @@ We have currently chosen three studies that compare the transcriptional response
 
 ## Methods
 We analysed the previously mentioned datasets in order to compare specific responses coming from the infection of SARS-CoV-2 and filter out genes differentially expressed but rather related to general immune/viral response. 
-This project created and followed a complete nextflow pipeline is freely available for use and may be found [here](https://github.com/avantikalal/covid-gene-expression/tree/master/project/SARS-CoV-2-infection/scripts).
+This project created and followed a complete nextflow pipeline freely available for use and may be found [here](https://github.com/avantikalal/covid-gene-expression/tree/master/project/SARS-CoV-2-infection/scripts).
 
 ## Results
 
