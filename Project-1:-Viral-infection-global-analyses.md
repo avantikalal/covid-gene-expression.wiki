@@ -32,7 +32,7 @@ This project created and followed a complete nextflow pipeline is freely availab
 
 ## Results
 
-### Clustering of samples and PCA general analyses
+### Clustering of samples and PCA general analysis
 
 
 
