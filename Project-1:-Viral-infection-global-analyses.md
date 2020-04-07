@@ -13,9 +13,8 @@ This project will follow a complete nextflow pipeline available [here](https://g
 
 ## Datasets
 We have currently chosen three studies that compare the transcriptional response of several cell types to different viruses (with different time points and concentrations as stated below): 
-
 |  Study  |  Virus  |  Strain  |  Cell type / Cell line  |  MOI  |  Time (hpi)  |
-|  -----  |  -----  |  -----  |  -----  |  -----  |  -----    |
+|  -----  |  -------  |  -----  |  -----  |  -----  |  -----    |
 |  GSE147507  |  SARS-CoV-2  |  USA-WA1/2020  |  NHBE  |  2  |  24 h  |
 |  GSE147507  |  SARS-CoV-2  |  USA-WA1/2020  |  A549  |  0.02  |  24 h  |
 |  GSE147507  |  RSV  |  A2  |  A549  |  15  |  24 h  |
@@ -29,8 +28,6 @@ We have currently chosen three studies that compare the transcriptional response
 |  GSE56197  |  SARS  |  Urbani strain  |  MRC5  |  3  |  24 h  |
 |  GSE56198  |  SARS  |  Urbani strain  |  MRC5  |  0.1  |  48 h  |
 |  GSE56199  |  SARS  |  Urbani strain  |  MRC5  |  3  |  48 h
-
-
 
 
 # Shared data
