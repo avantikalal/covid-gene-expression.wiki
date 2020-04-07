@@ -1,12 +1,29 @@
-# Shared data
+## Introduction
 
-## FastQC/MultiQC files for NHBE infected cells:
-https://github.com/avantikalal/covid-gene-expression/blob/master/MultiQC-FastQC.zip
+This wiki repository collects contributions related to the "Gene Expression" group in the COVID-19 Biohackathon April 5-11 2020. This page refers to one of the 5 projects from the Gene Expression group from the virtual BioHackathon of Covid-19 and aims at analysing RNAseq data from virus infected cells in order to detect key players in the dialogue of human and SARS-CoV-2.
+
+A general page where you may find how the projects are related may be found [here](). The links to the other projects are given below:
+2. [Human-viral infection analyses]()
+3. [Risk Factors analyses]()
+4. [Subtyping of expression response to drugs after COVID-19 infection]()
+5. [Reporting findings to electronical medical records]()
+
+## Methods
+This project will follow a complete nextflow pipeline available [here]().
+
+## Datasets
+We have currently chosen three studies that compare the transcriptional response of several cell types to different viruses (with different time points and concentrations as stated below): 
+
+
+
+
+# Shared data
 
 ## Differential Analysis EdgeR and DESeq2
 Mari: I performed DE analyis pairwise for gene counts between the samples (described below); all files along with reports can be downloaded [here](https://fex.insa-lyon.fr/get?k=g8NlLddBY4eJD3Sxr9n).
 Some minor comments: reports are either infected vs control (of each virus) or take into account multiple samples together. Multiple-sample files are mainly there for visualization, but no differential expression analysis was made taking into account all of them together for normalization. As we have too much library size variation (check for instance Inf-H1N1-2), I used the direct infected versus mock conditions of each viral condition for normalization and subsequent DE.
 
+Datasets used:
 |  Fastq  |  Sample  |
 | ------  | ------ |
 |  3-9-mock1-13_S20  |  Mock-H1N1-1  |
