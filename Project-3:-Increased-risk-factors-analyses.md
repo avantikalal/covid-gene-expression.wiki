@@ -1,6 +1,6 @@
 Analysis of HLA types that predispose individuals and populations to COVID-19 infection and mortality.
 
-The HLA types in the [SARS2_GSE147507](https://github.com/avantikalal/covid-gene-expression/wiki/Project-1:-Viral-infection-global-analyses#datasets) dataset are:
+The HLA types in the [dataset](https://github.com/avantikalal/covid-gene-expression/wiki/Project-1:-Viral-infection-global-analyses#datasets) are:
 
 | Dataset   | Cell line | HLA-A1 | HLA-A2 | HLA-B1 | HLA-B2 | HLA-C1 | HLA-C2 |
 |-----------|-----------|---------|---------|---------|---------|---------|---------|
