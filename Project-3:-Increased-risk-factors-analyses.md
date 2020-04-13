@@ -2,7 +2,7 @@ Analysis of HLA types that predispose individuals and populations to COVID-19 in
 
 The HLA types in the [SARS2_GSE147507](https://github.com/avantikalal/covid-gene-expression/wiki/Project-1:-Viral-infection-global-analyses#datasets) dataset are:
 
-| Dataset   | Cell line | HLA-A 1 | HLA-A 2 | HLA-B 1 | HLA-B 2 | HLA-C 1 | HLA-C 2 |
+| Dataset   | Cell line | HLA-A1 | HLA-A2 | HLA-B1 | HLA-B2 | HLA-C1 | HLA-C2 |
 |-----------|-----------|---------|---------|---------|---------|---------|---------|
 | GSE147507 | NHBE      | A*24:02 | A*34:02 | B*08:01 | B*15:07 | C*03:03 | C*07:01 |
 | GSE147507 | A549      | A*25:01 | A*30:01 | B*18:01 | B*44:03 | C*16:01 | C*12:03 |
